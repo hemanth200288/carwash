@@ -1,0 +1,251 @@
+.full-screen-wrapper {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.full-screen-container {
+  display: flex;
+  width: fit-content;
+  height: 100%;
+}
+
+.full-screen-panel {
+  width: 100vw;
+  height: 100vh;
+  flex-shrink: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.panel-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.panel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.panel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.7) 100%);
+}
+
+.panel-number {
+  position: absolute;
+  top: 8%;
+  left: 5%;
+  font-size: 12rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.05);
+  line-height: 1;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.premium-box {
+  position: relative;
+  z-index: 10;
+  width: 90%;
+  max-width: 500px;
+  margin-left: 8%;
+  background: linear-gradient(145deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 24px;
+  padding: 48px 40px;
+  box-shadow: 
+    0 25px 50px rgba(0,0,0,0.4),
+    0 0 0 1px rgba(255,255,255,0.05) inset,
+    0 1px 0 rgba(255,255,255,0.1) inset;
+}
+
+.box-content {
+  position: relative;
+}
+
+.box-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 12px 0;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #ffffff 0%, #e0e0e0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.box-subtitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: rgba(255,255,255,0.8);
+  margin: 0 0 24px 0;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.box-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.7);
+  margin: 0 0 32px 0;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 32px 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.85);
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.feature-item:last-child {
+  border-bottom: none;
+}
+
+.feature-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  color: #4ade80;
+}
+
+.box-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 32px;
+  background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+  border: none;
+  border-radius: 12px;
+  color: #0a0a0a;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(74, 222, 128, 0.3);
+}
+
+.box-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(74, 222, 128, 0.4);
+}
+
+.box-cta svg {
+  transition: transform 0.3s ease;
+}
+
+.box-cta:hover svg {
+  transform: translateX(4px);
+}
+
+@media (max-width: 1024px) {
+  .panel-number {
+    font-size: 8rem;
+    top: 6%;
+    left: 4%;
+  }
+
+  .premium-box {
+    width: 85%;
+    max-width: 420px;
+    padding: 36px 32px;
+    margin-left: 6%;
+  }
+
+  .box-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .panel-number {
+    font-size: 5rem;
+    top: 4%;
+    left: 3%;
+  }
+
+  .premium-box {
+    width: 90%;
+    max-width: 350px;
+    padding: 28px 24px;
+    margin-left: 4%;
+  }
+
+  .box-title {
+    font-size: 2rem;
+  }
+
+  .box-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .box-description {
+    font-size: 0.9rem;
+  }
+
+  .box-cta {
+    padding: 14px 28px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .panel-number {
+    font-size: 4rem;
+    top: 3%;
+  }
+
+  .premium-box {
+    width: 92%;
+    padding: 24px 20px;
+    margin-left: 3%;
+  }
+
+  .box-title {
+    font-size: 1.75rem;
+  }
+
+  .box-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .box-description {
+    font-size: 0.85rem;
+  }
+
+  .feature-item {
+    font-size: 0.85rem;
+  }
+
+  .box-cta {
+    padding: 12px 24px;
+    font-size: 0.85rem;
+  }
+}

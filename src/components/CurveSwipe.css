@@ -1,0 +1,177 @@
+.curve-swipe-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 20px;
+}
+
+.curve-container {
+  width: 100%;
+  max-width: 1200px;
+  position: relative;
+  z-index: 2;
+}
+
+.curve-svg {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 40px;
+}
+
+.curve-path {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.curve-path-1 {
+  stroke: url(#gradient1);
+}
+
+.curve-path-2 {
+  stroke: url(#gradient2);
+  opacity: 0.6;
+}
+
+.curve-content {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.curve-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 16px 0;
+  background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.curve-subtitle {
+  font-size: 1.25rem;
+  color: rgba(255,255,255,0.7);
+  margin: 0 0 60px 0;
+  line-height: 1.6;
+}
+
+.curve-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 60px;
+}
+
+.curve-feature {
+  text-align: center;
+  padding: 40px 30px;
+  background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.curve-feature:hover {
+  transform: translateY(-8px);
+  background: linear-gradient(145deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.04) 100%);
+  border-color: rgba(74, 222, 128, 0.3);
+}
+
+.feature-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 24px;
+  background: linear-gradient(135deg, rgba(74, 222, 128, 0.2) 0%, rgba(34, 197, 94, 0.1) 100%);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4ade80;
+}
+
+.curve-feature h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 12px 0;
+}
+
+.curve-feature p {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .curve-title {
+    font-size: 3rem;
+  }
+
+  .curve-features {
+    gap: 30px;
+  }
+
+  .curve-feature {
+    padding: 30px 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .curve-swipe-section {
+    padding: 40px 16px;
+  }
+
+  .curve-svg {
+    height: 150px;
+    margin-bottom: 30px;
+  }
+
+  .curve-title {
+    font-size: 2.5rem;
+  }
+
+  .curve-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+  }
+
+  .curve-features {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .curve-feature {
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .curve-title {
+    font-size: 2rem;
+  }
+
+  .curve-subtitle {
+    font-size: 1rem;
+  }
+
+  .feature-icon-wrapper {
+    width: 64px;
+    height: 64px;
+  }
+
+  .curve-feature h3 {
+    font-size: 1.25rem;
+  }
+
+  .curve-feature p {
+    font-size: 0.9rem;
+  }
+}
